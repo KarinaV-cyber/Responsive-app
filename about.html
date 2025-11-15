@@ -37,33 +37,47 @@
             </div>
         </div>
     </nav>
-    <h1 class="text-center">About me</h1>
-    <h3 class="text-center">Front-end developer from Jersey City, NJ </h3>
-    <div class="about-paragraphs text-center">
-        <p>
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Numquam
-            aperiam provident tempora? Cumque adipisci, non dolorem quia, odit qui
-            alias veniam excepturi rem dolor fugit dignissimos, sed voluptatum
-            blanditiis harum.
-        </p>
-    </div>
-    <div class="container">
-        <div class="row">
+    <h1 class="text-center mb-2">About Me</h1>
+    <h3 class="text-center mb-4 text-muted">Front-end developer from Jersey City, NJ</h3>
+    
+    <div class="container about-container">
+    
+        <div class="about-paragraphs text-center mx-auto">
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Numquam
+                aperiam provident tempora? Cumque adipisci, non dolorem quia, odit qui
+                alias veniam excepturi rem dolor fugit dignissimos, sed voluptatum
+                blanditiis harum.
+            </p>
+        </div>
+    
+        <!-- Project Gallery -->
+        <div class="row text-center mt-5 gy-4">
             <div class="col-sm-4">
-                <img src="images/images/yoga.png" class="img-fluid p-2 shadow rounded" />
+                <div class="project-card">
+                    <img src="images/images/yoga.png" class="img-fluid p-2 rounded project-img" alt="Yoga App">
+                </div>
             </div>
+    
             <div class="col-sm-4">
-                <img src="images/images/weather.png" class="img-fluid p-2 shadow rounded" />
+                <div class="project-card">
+                    <img src="images/images/weather.png" class="img-fluid p-2 rounded project-img" alt="Weather App">
+                </div>
             </div>
+    
             <div class="col-sm-4">
-                <img src="images/images/yogurt.png" class="img-fluid p-2 shadow rounded" />
+                <div class="project-card">
+                    <img src="images/images/yogurt.png" class="img-fluid p-2 rounded project-img" alt="Yogurt App">
+                </div>
             </div>
         </div>
+    
+        <!-- Contact -->
+        <div id="contact" class="mt-5 text-center">
+            <h2 class="mb-3">📮 Contact Me</h2>
+            <a href="mailto:virtualkarina2553@gmail.com" class="email-link">
+                Virtual ❤️ Karina
+            </a>
+        </div>
     </div>
-    <div id="contact" class="mt-5">
-        <h2 class="text-center">📮 Contact me</h2>
-        <a href="mailto:[YOUR EMAIL]" class="email-link"> [YOUR EMAIL] </a>
-    </div>
-</body>
-
-</html>
+    </body>
